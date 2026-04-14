@@ -1,0 +1,6 @@
+name: GiyuwbSync
+version: 1.0
+main: tr.com.giyuwb.sync.GiyuwbSync
+api-version: 1.16
+authors: [Ali]
+description: Site Envanter/Magaza baglantisi.
