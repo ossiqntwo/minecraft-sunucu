@@ -37,4 +37,4 @@ Geliştirici Web Sitesi: ossiqn.com.tr
 GitHub Deposu: github.com/ossiqntwo/minecraft-sunucu
 
 📄 Lisans
-Bu proje kişisel kullanım ve eğitim amaçlıdır. Ticari kullanım veya yeniden satış için izin alınması gerekmektedir.
+Bu proje UCRETSIZ amaçlıdır. Ticari kullanım veya yeniden satış için izin alınması gerekmektedir.
